@@ -1,19 +1,5 @@
 [
   {
-    "tag_name": "v0.9.0-beta.8",
-    "draft": false,
-    "prerelease": true,
-    "body": "### 更新内容\n- **优化检查更新**：在共享网络触发 GitHub API 限流（403/429）时自动回退读取静态索引，不再弹出限流报错\n- **新增 Flash 画质持久化**：切换低 / 中 / 高画质后，刷新或重开游戏窗口自动保持所选档位\n- **修复网页弹窗提示**：国服选服页维护或异常提示（`alert`）现在会正常弹出系统提示框，不再被静默吞掉\n- **安装包精简**：打包时剥离本地调试符号，安装包体积缩减至约 20 MB\n- **发布仓库迁移**：正式迁移至 `ZhiyanYe/NarutoOS2`\n\n> 首次打开若提示「无法验证开发者」，请右键点击应用 → 打开，或在「系统设置 → 隐私与安全性」中点击「仍要打开」。",
-    "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.8",
-    "assets": [
-      {
-        "name": "Naruto-OS-2-0.9.0-beta.8.dmg",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.8/Naruto-OS-2-0.9.0-beta.8.dmg",
-        "size": 20647850
-      }
-    ]
-  },
-  {
     "tag_name": "v0.9.0-beta.10",
     "draft": false,
     "prerelease": true,
