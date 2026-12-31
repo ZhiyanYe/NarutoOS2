@@ -1,5 +1,24 @@
 [
   {
+    "tag_name": "v0.9.0-beta.10",
+    "draft": false,
+    "prerelease": true,
+    "body": "### 重磅更新（v0.9.0-beta.10）\n\n- **修复全游戏弹窗九宫格缩放（`scale9Grid`）**：完整移植 Flash 九宫格渲染并接入显存回收机制，彻底修复装备、邮件、角色等弹窗顶部标题栏向上飘浮露缝、右上角花纹挤压变形及滚动条滑块拉伸异常\n- **升级默认字体为 macOS 苹方（`PingFang SC`）**：通过系统原生 CoreText 动态加载苹方字体（macOS 12–26 通用），还原旧版官方客户端的舒适中文观感\n- **修复邮件正文缺失中文**：为指定西文字体（`Arial` / `Tahoma` 等）自动补充系统 CJK 字符回退，彻底解决全中文邮件空白及混排邮件只剩数字的问题\n- **修复高等级忍者卡片排版折行**：扩展窄数字适配并支持苹方局部半宽数字，解决 `100` 级、`LV108` 等窄等级框末尾数字被挤到第二行的问题\n- **正式支持 Intel Mac（`x86_64`）与 macOS 12（Monterey）**：全仓完成 macOS 12.0 兼容降级，提供 Apple Silicon 与 Intel 双架构独立安装包，软件内「检查更新」自动按芯片架构匹配对应版本\n- **底层架构瘦身**：移除 18 个历史实验阶段编译宏、优化核心模块拆分并收口统一偏好存储，整体代码更轻量稳健\n\n### 下载说明\n- **Apple Silicon（M1 / M2 / M3 / M4 芯片）**：请下载 `Naruto-OS-2-0.9.0-beta.10.dmg`\n- **Intel 芯片（macOS 12.0 及以上）**：请下载 `Naruto-OS-2-0.9.0-beta.10-intel.dmg`\n\n> 首次打开若提示「无法验证开发者」，请右键点击应用 → 打开，或在「系统设置 → 隐私与安全性」中点击「仍要打开」。\n",
+    "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.10",
+    "assets": [
+      {
+        "name": "Naruto-OS-2-0.9.0-beta.10.dmg",
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.10/Naruto-OS-2-0.9.0-beta.10.dmg",
+        "size": 20680905
+      },
+      {
+        "name": "Naruto-OS-2-0.9.0-beta.10-intel.dmg",
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.10/Naruto-OS-2-0.9.0-beta.10-intel.dmg",
+        "size": 23017111
+      }
+    ]
+  },
+  {
     "tag_name": "v0.9.0-beta.8",
     "draft": false,
     "prerelease": true,
