@@ -1,5 +1,26 @@
 [
   {
+    "tag_name": "v0.9.0-beta.14",
+    "name": "Naruto OS 2 v0.9.0-beta.14（Apple Silicon & Intel 双架构）",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2027-01-01T12:01:48Z",
+    "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.14",
+    "body": "## 本版更新（v0.9.0-beta.14）\n\n- **新增巴西服支持**：首页可切换「巴西服」直接登录游玩，游戏资源缓存与官网登录数据均与国服完全隔离，互不影响。\n- **国服免选区直达游戏**：登录过一次后，下次打开直接进入上次区服的游戏画面，省去反复选区步骤；需要换区时可随时选择重新选区。\n- **多开挂机更省电、静音更安静**：优化后台与最小化标签的休眠节奏，多开静音时自动暂停底层音频硬件开销，进一步降低功耗与发热。\n- **双区缓存独立管理**：设置页支持分别查看与清理国服、巴西服的游戏资源缓存及档案官网缓存，按区清理互不干扰。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.14.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.14-intel.dmg`\n- **国服可选扩展包**：请前往 [assists-cn-v1.0.0-beta.1](https://github.com/ZhiyanYe/NarutoOS2/releases/tag/assists-cn-v1.0.0-beta.1) 下载 `.narutopack`，或在启动器内直接检查安装。\n",
+    "assets": [
+      {
+        "name": "Naruto-OS-2-0.9.0-beta.14-intel.dmg",
+        "size": 23204163,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.14/Naruto-OS-2-0.9.0-beta.14-intel.dmg"
+      },
+      {
+        "name": "Naruto-OS-2-0.9.0-beta.14.dmg",
+        "size": 21933653,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.14/Naruto-OS-2-0.9.0-beta.14.dmg"
+      }
+    ]
+  },
+  {
     "tag_name": "v0.9.0-beta.13",
     "name": "Naruto OS 2 v0.9.0-beta.13（Apple Silicon & Intel 双架构）",
     "prerelease": true,
