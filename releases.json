@@ -1,72 +1,101 @@
 [
   {
-    "tag_name": "v0.9.0-beta.12",
-    "draft": false,
+    "tag_name": "v0.9.0-beta.13",
+    "name": "Naruto OS 2 v0.9.0-beta.13（Apple Silicon & Intel 双架构）",
     "prerelease": true,
-    "body": "## 本版更新（v0.9.0-beta.12）\n\n- **多开内存进一步优化**：大幅优化后台标签的显存与内存占用，多开挂机更轻快稳健。\n- **深色模式全面焕新**：采用更通透的中性深炭灰配色，拉开侧栏、主区与控件层级；精修缓存页与档案页排版（档案页收口为纯粹的账号管理），并移除游戏顶栏标签的绿色焦点框。\n- **更新体验升级**：新增「启动时自动检查更新」（可在「常规」设置随时关闭，有新版本以红点轻提示不打断使用），并优化更新说明弹窗的段落排版。\n- **快捷调速与轻提示**：安装签名扩展包后，支持 `⌘[` / `⌘]` 快捷升降倍速、`⌘0` 一键回 `1×`，切档时顶部浮现轻提示胶囊。\n- **一键导出诊断报告**：在「缓存」页新增「导出诊断报告」，自动脱敏不含任何账号凭据，方便快速反馈问题。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.12.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.12-intel.dmg`\n- **国服可选扩展包**：请前往 [assists-cn-v1.0.0-beta.1](https://github.com/ZhiyanYe/NarutoOS2/releases/tag/assists-cn-v1.0.0-beta.1) 下载 `.narutopack`，或在启动器内直接检查安装。\n",
-    "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.12",
+    "draft": false,
+    "published_at": "2027-01-01T01:01:30Z",
+    "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.13",
+    "body": "## 本版更新（v0.9.0-beta.13）\n\n- **画面更稳、显存占用大幅下降**：优化战斗特效与高分辨率下的图形渲染开销，多开长时游玩更轻快，大幅减少偶发长卡顿。\n- **挂机更安静省电**：优化空闲连接与后台标签的运行节奏，多开挂机更低耗、少发热。\n- **多开进服与切图更顺畅**：优化多标签同时加载时的资源准备效率，减少相互等待与加载毛刺。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.13.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.13-intel.dmg`\n- **国服可选扩展包**：请前往 [assists-cn-v1.0.0-beta.1](https://github.com/ZhiyanYe/NarutoOS2/releases/tag/assists-cn-v1.0.0-beta.1) 下载 `.narutopack`，或在启动器内直接检查安装。\n",
     "assets": [
       {
-        "name": "Naruto-OS-2-0.9.0-beta.12.dmg",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.12/Naruto-OS-2-0.9.0-beta.12.dmg",
-        "size": 21366336
+        "name": "Naruto-OS-2-0.9.0-beta.13-intel.dmg",
+        "size": 22907586,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.13/Naruto-OS-2-0.9.0-beta.13-intel.dmg"
       },
       {
+        "name": "Naruto-OS-2-0.9.0-beta.13.dmg",
+        "size": 21654745,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.13/Naruto-OS-2-0.9.0-beta.13.dmg"
+      }
+    ]
+  },
+  {
+    "tag_name": "v0.9.0-beta.12",
+    "name": "Naruto OS 2 v0.9.0-beta.12（Apple Silicon & Intel 双架构）",
+    "prerelease": true,
+    "draft": false,
+    "published_at": "2026-12-31T13:09:03Z",
+    "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.12",
+    "body": "## 本版更新（v0.9.0-beta.12）\n\n- **多开内存进一步优化**：大幅优化后台标签的显存与内存占用，多开挂机更轻快稳健。\n- **深色模式全面焕新**：采用更通透的中性深炭灰配色，拉开侧栏、主区与控件层级；精修缓存页与档案页排版（档案页收口为纯粹的账号管理），并移除游戏顶栏标签的绿色焦点框。\n- **更新体验升级**：新增「启动时自动检查更新」（可在「常规」设置随时关闭，有新版本以红点轻提示不打断使用），并优化更新说明弹窗的段落排版。\n- **快捷调速与轻提示**：安装签名扩展包后，支持 `⌘[` / `⌘]` 快捷升降倍速、`⌘0` 一键回 `1×`，切档时顶部浮现轻提示胶囊。\n- **一键导出诊断报告**：在「缓存」页新增「导出诊断报告」，自动脱敏不含任何账号凭据，方便快速反馈问题。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.12.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.12-intel.dmg`\n- **国服可选扩展包**：请前往 [assists-cn-v1.0.0-beta.1](https://github.com/ZhiyanYe/NarutoOS2/releases/tag/assists-cn-v1.0.0-beta.1) 下载 `.narutopack`，或在启动器内直接检查安装。\n",
+    "assets": [
+      {
         "name": "Naruto-OS-2-0.9.0-beta.12-intel.dmg",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.12/Naruto-OS-2-0.9.0-beta.12-intel.dmg",
-        "size": 22234389
+        "size": 22234389,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.12/Naruto-OS-2-0.9.0-beta.12-intel.dmg"
+      },
+      {
+        "name": "Naruto-OS-2-0.9.0-beta.12.dmg",
+        "size": 21366336,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.12/Naruto-OS-2-0.9.0-beta.12.dmg"
       }
     ]
   },
   {
     "tag_name": "v0.9.0-beta.11",
-    "draft": false,
+    "name": "Naruto OS 2 v0.9.0-beta.11（Apple Silicon & Intel 双架构）",
     "prerelease": true,
-    "body": "## 本版更新（v0.9.0-beta.11）\n\n- **多开体验优化**：优化多标签同时运行时的网络连接、内存占用与切换流畅度，后台标签自动降载静音，切回前台无黑屏闪烁。\n- **扩展功能增强**：安装官方签名可选扩展包后，游戏内「更多」面板新增倍速调节（支持 `1× / 2× / 3× / 5× / 10×` 热切；窗口仍可见时挂机不降速，最小化或切至后台标签自动回 `1×` 并静音）。\n- **加载速度与稳定性修复**：优化静态配置缓存策略，修复进游戏时偶发卡在 5% 的问题，整体加载更快更稳。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.11.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.11-intel.dmg`\n- **国服可选扩展包**：请前往 [assists-cn-v1.0.0-beta.1](https://github.com/ZhiyanYe/NarutoOS2/releases/tag/assists-cn-v1.0.0-beta.1) 下载 `.narutopack`，或在启动器内直接检查安装。\n",
+    "draft": false,
+    "published_at": "2026-12-31T10:35:32Z",
     "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.11",
+    "body": "## 本版更新（v0.9.0-beta.11）\n\n- **多开体验优化**：优化多标签同时运行时的网络连接、内存占用与切换流畅度，后台标签自动降载静音，切回前台无黑屏闪烁。\n- **扩展功能增强**：安装官方签名可选扩展包后，游戏内「更多」面板新增倍速调节（支持 `1× / 2× / 3× / 5× / 10×` 热切；窗口仍可见时挂机不降速，最小化或切至后台标签自动回 `1×` 并静音）。\n- **加载速度与稳定性修复**：优化静态配置缓存策略，修复进游戏时偶发卡在 5% 的问题，整体加载更快更稳。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.11.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.11-intel.dmg`\n- **国服可选扩展包**：请前往 [assists-cn-v1.0.0-beta.1](https://github.com/ZhiyanYe/NarutoOS2/releases/tag/assists-cn-v1.0.0-beta.1) 下载 `.narutopack`，或在启动器内直接检查安装。\n",
     "assets": [
       {
-        "name": "Naruto-OS-2-0.9.0-beta.11.dmg",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.11/Naruto-OS-2-0.9.0-beta.11.dmg",
-        "size": 20707261
+        "name": "Naruto-OS-2-0.9.0-beta.11-intel.dmg",
+        "size": 23077197,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.11/Naruto-OS-2-0.9.0-beta.11-intel.dmg"
       },
       {
-        "name": "Naruto-OS-2-0.9.0-beta.11-intel.dmg",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.11/Naruto-OS-2-0.9.0-beta.11-intel.dmg",
-        "size": 23077197
+        "name": "Naruto-OS-2-0.9.0-beta.11.dmg",
+        "size": 20707261,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.11/Naruto-OS-2-0.9.0-beta.11.dmg"
       }
     ]
   },
   {
     "tag_name": "v0.9.0-beta.10",
-    "draft": false,
+    "name": "Naruto OS 2 v0.9.0-beta.10（Apple Silicon & Intel 双架构）",
     "prerelease": true,
-    "body": "## 本版更新（v0.9.0-beta.10）\n\n- **界面缩放修复**：修复装备、邮件、角色等弹窗顶部标题栏偏移、角花变形及滚动条拉伸异常。\n- **中文显示与字体升级**：默认升级为系统苹方字体，修复邮件正文中文缺失及高等级忍者卡片（如 `100`、`LV108`）数字折行问题。\n- **正式支持 Intel Mac 与 macOS 12+**：提供 Apple Silicon 与 Intel 双架构安装包，应用内「检查更新」自动按芯片匹配对应版本。\n- **基础优化**：清理历史冗余逻辑，提升整体运行稳定性。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.10.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.10-intel.dmg`\n\n> 首次打开若提示「无法验证开发者」，请右键点击应用 → 打开，或在「系统设置 → 隐私与安全性」中点击「仍要打开」。\n",
+    "draft": false,
+    "published_at": "2026-12-31T07:50:59Z",
     "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/v0.9.0-beta.10",
+    "body": "## 本版更新（v0.9.0-beta.10）\n\n- **界面缩放修复**：修复装备、邮件、角色等弹窗顶部标题栏偏移、角花变形及滚动条拉伸异常。\n- **中文显示与字体升级**：默认升级为系统苹方字体，修复邮件正文中文缺失及高等级忍者卡片（如 `100`、`LV108`）数字折行问题。\n- **正式支持 Intel Mac 与 macOS 12+**：提供 Apple Silicon 与 Intel 双架构安装包，应用内「检查更新」自动按芯片匹配对应版本。\n- **基础优化**：清理历史冗余逻辑，提升整体运行稳定性。\n\n---\n\n### 下载说明\n- **Apple Silicon（M 系列芯片）**：下载 `Naruto-OS-2-0.9.0-beta.10.dmg`\n- **Intel 芯片（macOS 12+）**：下载 `Naruto-OS-2-0.9.0-beta.10-intel.dmg`\n\n> 首次打开若提示「无法验证开发者」，请右键点击应用 → 打开，或在「系统设置 → 隐私与安全性」中点击「仍要打开」。\n",
     "assets": [
       {
         "name": "Naruto-OS-2-0.9.0-beta.10-intel.dmg",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.10/Naruto-OS-2-0.9.0-beta.10-intel.dmg",
-        "size": 23017111
+        "size": 23017111,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.10/Naruto-OS-2-0.9.0-beta.10-intel.dmg"
       },
       {
         "name": "Naruto-OS-2-0.9.0-beta.10.dmg",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.10/Naruto-OS-2-0.9.0-beta.10.dmg",
-        "size": 20680905
+        "size": 20680905,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/v0.9.0-beta.10/Naruto-OS-2-0.9.0-beta.10.dmg"
       }
     ]
   },
   {
     "tag_name": "assists-cn-v1.0.0-beta.1",
-    "draft": false,
+    "name": "国服可选扩展包 v1.0.0-beta.1",
     "prerelease": true,
-    "body": "### 说明\n- 适用于 **Naruto OS 2**（国服通道）的可选加密扩展包（Ed25519 签名校验）。\n- 下载后直接拖入启动器窗口，或双击使用 Naruto OS 2 打开即可完成安装；后续可在「设置 → 常规」中检查更新或随时卸载。",
+    "draft": false,
+    "published_at": "2026-12-31T07:57:31Z",
     "html_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/tag/assists-cn-v1.0.0-beta.1",
+    "body": "### 说明\n- 适用于 **Naruto OS 2**（国服通道）的可选加密扩展包（Ed25519 签名校验）。\n- 下载后直接拖入启动器窗口，或双击使用 Naruto OS 2 打开即可完成安装；后续可在「设置 → 常规」中检查更新或随时卸载。",
     "assets": [
       {
         "name": "Naruto-Assists-CN-1.0.0-beta.1.narutopack",
-        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/assists-cn-v1.0.0-beta.1/Naruto-Assists-CN-1.0.0-beta.1.narutopack",
-        "size": 975406
+        "size": 975406,
+        "browser_download_url": "https://github.com/ZhiyanYe/NarutoOS2/releases/download/assists-cn-v1.0.0-beta.1/Naruto-Assists-CN-1.0.0-beta.1.narutopack"
       }
     ]
   }
