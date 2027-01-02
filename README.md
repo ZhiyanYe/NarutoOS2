@@ -4,10 +4,10 @@
 
 # Naruto OS 2
 
-专为 Apple Silicon Mac 优化的《火影忍者 Online》第三方原生桌面客户端
+面向 macOS 的《火影忍者 Online》第三方原生桌面客户端
 
-[![Platform](https://img.shields.io/badge/macOS-14.0%2B%20(Apple%20Silicon)-1e6b4a)](#安装说明)
-[![Release](https://img.shields.io/github/v/release/ZhiyanYe/NarutoOS2?include_prereleases&color=1e6b4a)](https://github.com/ZhiyanYe/NarutoOS2/releases)
+[![Platform](https://img.shields.io/badge/macOS-12.0%2B%20(Apple%20Silicon%20%26%20Intel)-1e6b4a)](#安装说明)
+[![Release](https://img.shields.io/github/v/release/ZhiyanYe/NarutoOS2?color=1e6b4a)](https://github.com/ZhiyanYe/NarutoOS2/releases)
 
 </div>
 
@@ -15,15 +15,15 @@
 
 ## 简介
 
-**Naruto OS 2** 是一款由个人独立维护的免费 macOS 第三方桌面客户端，基于开源 Flash 播放器内核 **Ruffle**，针对 Apple Silicon（M 系列芯片）与 Metal 图形接口做了深度原生适配，提供独立登录档案管理、高帧率流畅渲染与轻量化桌面体验。
+**Naruto OS 2** 是一款由个人独立维护的免费 macOS 第三方桌面客户端，基于开源 Flash 播放器内核 **Ruffle**，针对 macOS 与 Metal 图形接口做了深度原生适配，支持 **国服与巴西服双区独立运行**、多档案管理、高帧率流畅渲染与轻量化桌面体验。
 
-> 本软件免费提供使用，与游戏官方无任何隶属、合作或授权关系。目前处于公开 Beta 测试阶段，仅提供 Apple Silicon（arm64）版本。
+> 本软件免费提供使用，与游戏官方无任何隶属、合作或授权关系。现已发布 **v1.0.0 正式版**，提供 Apple Silicon（M 系列芯片）与 Intel 双架构安装包（macOS 12.0+）。
 
 ---
 
 ## 安装说明
 
-1. 前往 [Releases 页面](https://github.com/ZhiyanYe/NarutoOS2/releases) 下载最新版的 `Naruto-OS-2-*.dmg`。
+1. 前往 [Releases 页面](https://github.com/ZhiyanYe/NarutoOS2/releases) 下载对应架构的 `Naruto-OS-2-*.dmg`（M 系列芯片选默认版，Intel 芯片选 `-intel.dmg`）。
 2. 双击打开 DMG，将 **Naruto OS 2** 拖入 `应用程序（Applications）` 文件夹。
 3. **首次打开放行说明**：由于本软件尚未购买 Apple Developer ID 商业签名与公证，macOS 首次启动时可能会提示「无法验证开发者」或「已损坏」：
    - 打开「系统设置 → 隐私与安全性」，在底部找到关于 `Naruto OS 2` 的提示并点击 **「仍要打开」**；
@@ -31,6 +31,20 @@
      ```bash
      xattr -cr "/Applications/Naruto OS 2.app"
      ```
+
+---
+
+## 可选外置扩展包说明
+
+**客户端本体（`.dmg`）保持纯净，不内置任何外挂、修改器或第三方扩展，默认仅加载游戏官方原版资源。**
+
+如需语言汉化或日常操作减负，可在 Releases 页面按需自行下载 `.narutopack` 外置扩展包并拖入启动器安装（默认不预装，各项功能均可单独开关，且全部不修改服务端数据或游戏数值）：
+
+- **国服日常便利扩展包**（`Naruto-Assists-CN-*.narutopack`）：日常助手、查克拉批量修炼、达摩挑战。
+- **巴西服日常汉化包**（`Naruto-Localization-BR-*.narutopack`）：本地显示层核心界面、任务道具与技能文案汉化。
+- **巴西服日常便利扩展包**（`Naruto-Assists-BR-*.narutopack`）：日常助手、达摩、忍术训练、八门。
+
+> 扩展包均属非官方可选组件，由用户自行决定是否下载启用，并自行承担对应游戏官方规则下的使用风险。
 
 ---
 
@@ -46,7 +60,8 @@
 
 **实用小贴士：**
 - **清理缓存**：若登录页或游戏资源偶发异常，可在「设置 → 缓存」或游戏菜单中执行「仅清缓存」，无需重新输入账号密码。
-- **检查更新**：在「设置 → 关于」中点击「检查更新」，即可获取最新 Beta 或正式版本。
+- **诊断报告**：需要排查异常时，可在屏幕顶部菜单栏点击「帮助 → 导出诊断报告…」（自动脱敏，不包含账号密码与登录凭据）。
+- **检查更新**：在「设置 → 关于」中点击「检查更新」，即可获取最新正式版本。
 
 ---
 
@@ -76,7 +91,7 @@ Naruto OS 2 免费提供使用。如果这个项目对你有所帮助，欢迎�
 Naruto OS 2 是由个人独立维护的免费第三方 macOS 桌面客户端，用于访问和运行《火影忍者 Online》官方网页端。本项目与游戏开发商、发行商、运营商及相关知识产权权利人不存在隶属、代理、合作或官方授权关系。
 
 ### 软件与版权
-- 本软件不提供独立游戏服务器，不修改游戏服务端逻辑，不内置任何外挂、修改器或第三方插件。
+- 客户端本体不提供独立游戏服务器，不修改游戏服务端逻辑，不内置任何外挂、数值修改器或第三方插件；可选外置扩展包（如本地显示汉化与日常操作减负扩展）默认不预装，由用户自行决定是否安装。
 - 不提供账号交易、代练、充值代理或解锁码销售服务。
 - 《火影忍者》《火影忍者 Online》及相关名称、商标、美术、音视频及游戏内容归相应权利人所有。
 
@@ -97,7 +112,7 @@ Naruto OS 2 是由个人独立维护的免费第三方 macOS 桌面客户端，�
 - 仅在启动时检查更新（可在「常规」设置中随时关闭）、主动点击「检查更新」或访问项目主页时连接 GitHub 公开接口。
 
 ### 使用风险
-**本软件为非官方第三方客户端，使用时存在兼容性异常、登录受限、账号冻结或封禁等风险。** 请在使用前阅读并遵守[《腾讯游戏许可及服务协议》](https://game.qq.com/contract.shtml)及游戏官方相关规定；如相关规则禁止使用，请勿使用。作者无法保证游戏官方持续允许或兼容本软件，也无权解除账号处罚或恢复游戏数据。完整条款请参阅客户端首次启动时的《使用协议与免责声明》。
+**本软件及相关可选外置扩展包均为非官方第三方组件，使用时存在兼容性异常、登录受限、账号冻结或封禁等风险。** 请在使用前阅读并遵守[《腾讯游戏许可及服务协议》](https://game.qq.com/contract.shtml)及对应区服游戏官方相关规定；如相关规则禁止使用，请勿使用。作者无法保证游戏官方持续允许或兼容本软件，也无权解除账号处罚或恢复游戏数据。完整条款请参阅客户端首次启动时的《使用协议与免责声明》。
 
 ### 反馈与联系
 如遇问题或有改进建议，欢迎前往 [Issues](https://github.com/ZhiyanYe/NarutoOS2/issues) 反馈（提交日志或截图前请先遮挡账号等个人敏感信息）。
